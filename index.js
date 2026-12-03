@@ -3,7 +3,6 @@ const participants = [
   { name: "スゥ", occupation: "other" },
   { name: "まてぅもと", occupation: "engineer" },
   { name: "たぬきち", occupation: "other" },
-  { name: "李", occupation: "engineer" },
   { name: "みねやま", occupation: "engineer" },
   { name: "かねこ", occupation: "other" },
   { name: "安☆川", occupation: "engineer" }
